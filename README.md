@@ -1,6 +1,6 @@
 # Debian 13 hardening with CIS
 
-`cis_debian13.sh` audits Debian 13 servers and workstations against the **CIS Debian Linux 13 Benchmark v1.0.0** (16 December 2025). It covers **343 recommendations** and can apply fixes for failed checks.
+`cis_debian13.sh` audits Debian 13 servers and workstations against the **CIS Debian Linux 13 Benchmark v1.0.0** . It covers **343 recommendations** and can apply fixes for failed checks.
 
 [Quick start](#quick-start) · [Remediation](#remediation) · [Options](#options) · [Reports and evidence](#reports-and-evidence) · [Result codes](#result-codes)
 
